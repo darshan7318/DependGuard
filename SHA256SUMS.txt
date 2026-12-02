@@ -1,0 +1,2 @@
+ed3e0c8fe3a25395cd2abb4f6724134ff52f707d0814206366d798621ad4bf54  DependGuard-cli-win-x64-v0.1.0-preview.zip
+4c6e25bb3591e3f9c33d3f86103bb94270bc4201adc6e8f87bfc78d363ba58a8  DependGuard-desktop-win-x64-v0.1.0-preview.zip
