@@ -1,0 +1,2 @@
+# Privacy
+The application has no mandatory online service and does not intentionally transmit manifests or approval data. JSON reports may contain private dependency names and exact versions. Review before sharing. Windows and bundled runtime components have separate privacy behavior and policies, including https://privacy.microsoft.com/privacystatement. GitHub activity is governed by GitHub policies.
